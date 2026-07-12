@@ -71,10 +71,10 @@ class TestImportarCsv:
         with pytest.raises(VendaImportError):
             importar_csv(caminho)
 
-    def test_quantidade_com_separador_de_milhar_br_nao_e_truncada(self, tmp_path):
-        """Regressao: `int(float("1.234".replace(",", ".")))` truncava para 1 em vez de 1234."""
+    def test_quantidade_no_formato_br_completo_nao_quebra_nem_e_truncada(self, tmp_path):
+        """Regressao: `int(float(qtd.replace(",", ".")))` so trocava a virgula — "1.234,00" (BR, milhar+decimal) virava "1.234.00", que `float()` rejeita (ValueError, importacao falhava inteira em vez de ler 1234)."""
         caminho = tmp_path / "vendas_qtd_br.csv"
-        caminho.write_text("id,data,quantidade,valor\n1,10/06/2026,1.234,150.00\n", encoding="utf-8")
+        caminho.write_text("id,data,quantidade,valor\n1,10/06/2026,\"1.234,00\",150.00\n", encoding="utf-8")
 
         vendas = importar_csv(caminho)
 

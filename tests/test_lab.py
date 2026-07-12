@@ -213,6 +213,17 @@ class TestDiagnosticarCampanha:
         assert diag.escalar == "Sim, com cautela"
         assert diag.pausar == "Nao"
 
+    def test_respeita_kpis_alvo_customizado_em_vez_do_padrao_global(self):
+        """Regressao: a funcao ignorava kpis_alvo e usava sempre CTR_MINIMO_PADRAO/FREQUENCIA_MAXIMA_PADRAO, diferente do resto do modulo."""
+        m = Metricas(gasto=100.0, conversoes=5, receita=500.0, cliques=20, impressoes=1000, frequencia=1.0)  # ctr=2%
+        c = DesempenhoCampanha("c1", "Campanha X", m, Classificacao.VENCEDORA)
+
+        diag_padrao = diagnosticar_campanha(c, None)
+        assert diag_padrao.melhorar == "Manter e monitorar"  # 2% >= CTR_MINIMO_PADRAO (1.0%)
+
+        diag_customizado = diagnosticar_campanha(c, None, {"ctr_minimo_aceitavel": 5.0})
+        assert diag_customizado.melhorar == "Revisar segmentacao/criativo"  # 2% < 5% configurado
+
 
 class TestGerarProximosTestes:
     def test_gargalo_addtocart_gera_sugestao_de_copy(self):
@@ -259,3 +270,23 @@ class TestMontarPlanoEstrategico:
     def test_sem_dados_todas_as_secoes_tem_mensagem_padrao_em_vez_de_vazias(self):
         plano = montar_plano_estrategico([], [], [], [])
         assert plano.fazer_hoje and plano.fazer_semana and plano.evitar and plano.investir_mais and plano.cortar
+
+    def test_nomes_de_campanha_com_apostrofo_nao_quebram_dedup_em_cortar(self):
+        """
+        Regressao: o dedup de `cortar` extraia o nome ja adicionado via
+        `.split("'")[1]` em vez de usar o nome real do objeto. Para uma
+        campanha em `desperdicio` chamada "Samba d'Elas", a extracao por
+        posicao de aspas dava "Samba d" — fazendo uma campanha DIFERENTE,
+        literalmente chamada "Samba d" (em `reduzir`), ser incorretamente
+        tratada como duplicata e sumir de `cortar`.
+        """
+        m_desperdicio = Metricas(gasto=50.0, conversoes=0, cliques=5, impressoes=5000)
+        m_reduzir = Metricas(gasto=100.0, conversoes=2, receita=50.0, cliques=20, impressoes=1000)  # roas 0.5
+        c1 = DesempenhoCampanha("c1", "Samba d'Elas", m_desperdicio, Classificacao.PERDEDORA)
+        c2 = DesempenhoCampanha("c2", "Samba d", m_reduzir, Classificacao.PERDEDORA)
+
+        plano = montar_plano_estrategico([c1, c2], [], [], [])
+
+        assert len(plano.cortar) == 2
+        assert any("Samba d'Elas" in linha for linha in plano.cortar)
+        assert any("reduzir orcamento" in linha and "Elas" not in linha for linha in plano.cortar)
