@@ -312,3 +312,4 @@ dados reais, em [`docs/PLANO_DESENVOLVIMENTO.md`](docs/PLANO_DESENVOLVIMENTO.md)
 que ainda falta da Etapa 7.8 (passe visual "premium" completo, geracao do catalogo real de
 ideias de publico). A Etapa 9 (automacao/agendamento) segue em aberto, a definir com o
 usuario.
+# JDN_AI
