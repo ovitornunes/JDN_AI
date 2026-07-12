@@ -1,0 +1,41 @@
+# ==============================================================
+# JDN AI Manager - Dependencias
+# Etapa 2: integracao somente-leitura com a Meta Marketing API.
+# ==============================================================
+
+# Configuracao e variaveis de ambiente
+# pydantic/pydantic-core tambem ajustados por falta de wheel pre-compilada
+# para esta versao do Python (compilacao local exigiria toolchain Rust/MSVC
+# completo, indisponivel neste ambiente).
+python-dotenv==1.2.2
+pydantic==2.13.4
+pydantic-settings==2.14.2
+
+# Manipulacao e analise de dados
+# Versoes ajustadas para ter wheels pre-compiladas disponiveis no Python em uso
+# (as versoes originalmente pinadas nao publicam wheel para esta versao do Python,
+# o que forcava compilacao local via meson/Visual Studio, indisponivel neste ambiente).
+pandas==3.0.3
+numpy==2.5.1
+
+# Logging estruturado
+loguru==0.7.3
+
+# CLI / execucao do sistema
+# typer==0.12.3 tinha um bug real de parsing de opcoes com valor (ex.:
+# --date-preset last_30d) quando combinado com o click mais recente
+# (8.4.2, instalado automaticamente como dependencia). Atualizado para a
+# versao mais recente do typer, que exigiu tambem atualizar o rich.
+typer==0.26.8
+rich==15.0.0
+
+# Utilidades de data/hora
+python-dateutil==2.9.0.post0
+
+# Integracao HTTP com a Meta Graph API (Marketing API) - somente leitura
+requests==2.32.3
+
+# Testes
+pytest==8.2.2
+pytest-cov==5.0.0
+responses==0.25.3

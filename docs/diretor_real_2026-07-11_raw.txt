@@ -1,0 +1,668 @@
+[32m2026-07-11 22:25:52.526[0m | [1mINFO    [0m | [36mjdn_ai_manager.analytics.engine[0m:[36manalisar[0m:[36m70[0m - [1mMotor de analise: iniciando analise do periodo 'last_30d' (somente leitura).[0m
+[32m2026-07-11 22:25:56.190[0m | [1mINFO    [0m | [36mjdn_ai_manager.analytics.engine[0m:[36manalisar[0m:[36m100[0m - [1mMotor de analise: 4 campanhas analisadas (0 vencedoras, 0 perdedoras).[0m
+
+Diretor de Marketing IA — 2026-07-11
+
+O que fazer hoje
+  - [ALTA] Desperdicio de orcamento: Pause ou redirecione o orcamento de 
+'CAMPANHA - VENDAS ABERTA — PIXEL' — R$ 147,04 sem retorno.
+  - [ALTA] Riscos identificados: Confirme no Events Manager da Meta se o evento
+Purchase esta sendo recebido; confirme com a plataforma de ticketing se o pixel
+dispara na pagina de confirmacao de pagamento.
+
+┌───────── ALTA Desperdicio de orcamento — Onde existe desperdicio? ──────────┐
+│ Diagnostico: Pelo menos R$ 194,64 foram gastos em campanhas sem nenhuma     │
+│ conversao registrada.                                                       │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - Campanha 'CAMPANHA - VENDAS ABERTA — PIXEL': R$ 147,04 gastos, 0        │
+│ conversoes.                                                                 │
+│   - Campanha 'CAMPANHA - RMKT INSTA — PIXEL': R$ 47,60 gastos, 0            │
+│ conversoes.                                                                 │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - O publico/criativo dessas campanhas nao converte, ou                    │
+│   - existe um problema de rastreamento de conversao que impede a Meta de    │
+│ ver vendas que aconteceram (ver decisao 'Riscos identificados').            │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Pause ou redirecione o orcamento de 'CAMPANHA - VENDAS ABERTA — PIXEL' │
+│ — R$ 147,04 sem retorno.                                                    │
+│   2. Pause ou redirecione o orcamento de 'CAMPANHA - RMKT INSTA — PIXEL' —  │
+│ R$ 47,60 sem retorno.                                                       │
+│                                                                             │
+│ Impacto esperado: Ate R$ 194,64 por periodo podem ser redirecionados para   │
+│ campanhas com retorno comprovado.                                           │
+│ Confianca: MEDIA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌────────────── ALTA Riscos identificados — Qual risco existe? ───────────────┐
+│ Diagnostico: 2 risco(s) identificado(s) que merecem atencao.                │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - R$ 208,48 investidos no periodo sem NENHUMA conversao de Purchase       │
+│ atribuida pela Meta.                                                        │
+│   - kpis_alvo (cpa_maximo_aceitavel/roas_minimo_aceitavel) nao configurados │
+│ — classificacoes de campanha sao apenas orientativas.                       │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - O evento de Purchase pode nao estar disparando corretamente na          │
+│ plataforma de ticketing (ver investigacao registrada em                     │
+│ docs/PLANO_DESENVOLVIMENTO.md).                                             │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Confirme no Events Manager da Meta se o evento Purchase esta sendo     │
+│ recebido; confirme com a plataforma de ticketing se o pixel dispara na      │
+│ pagina de confirmacao de pagamento.                                         │
+│   2. Preencha kpis_alvo em config_evento.json para decisoes mais precisas.  │
+│                                                                             │
+│ Impacto esperado: Agir sobre esses riscos agora evita perdas maiores        │
+│ (orcamento desperdicado, meta nao atingida, oportunidade de lote perdida).  │
+│ Confianca: MEDIA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌──────────── MEDIA Orcamento diario — Quanto devo investir hoje? ────────────┐
+│ Diagnostico: Nenhuma campanha foi classificada como vencedora ou perdedora  │
+│ — provavelmente porque kpis_alvo                                            │
+│ (cpa_maximo_aceitavel/roas_minimo_aceitavel) nao esta configurado em        │
+│ config_evento.json.                                                         │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - Gasto total no periodo analisado (last_30d): R$ 208,48.                 │
+│   - 0 campanha(s) vencedora(s), 0 perdedora(s), de 4 analisada(s).          │
+│   - Orcamento diario medio configurado: R$ 700,00.                          │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - O desempenho recente e representativo do desempenho nos proximos dias   │
+│ (pode nao ser, se houver sazonalidade ou fadiga de criativo).               │
+│   - Mudancas de orcamento acima de ~20% de uma vez podem reiniciar a fase   │
+│ de aprendizado do Meta e piorar o desempenho temporariamente.               │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Preencha kpis_alvo em config_evento.json para habilitar recomendacoes  │
+│ de orcamento precisas.                                                      │
+│                                                                             │
+│ Impacto esperado: Sem essa configuracao, qualquer valor especifico          │
+│ recomendado seria um chute.                                                 │
+│ Confianca: MEDIA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌──────── MEDIA Criativos para substituir — Qual criativo substituir? ────────┐
+│ Diagnostico: 1 criativo(s) com fadiga de audiencia e 5 com desempenho fraco │
+│ identificados.                                                              │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - 'Juntou, Deu Nisso! 2026-07-10-d8ba6014f15eaf589543316b5bed7db3':       │
+│ frequencia 3.14 (fadiga de audiencia) — CTR 2.3%.                           │
+│   - 'Anúncio de um post da Página                                           │
+│ 2026-07-09-97ff563a52f793e3c8663fa5c6960a38': CPA sem conversao registrada, │
+│ gasto R$ 2,41 sem retorno proporcional.                                     │
+│   - 'Anúncio de um post da Página                                           │
+│ 2026-07-09-8a7a9c977ca32f826574c701def4fcfb': CPA sem conversao registrada, │
+│ gasto R$ 0,23 sem retorno proporcional.                                     │
+│   - 'Anúncio de um post da Página                                           │
+│ 2026-07-09-4c87d88bb73e6a9a12ebb9499c91c69d': CPA sem conversao registrada, │
+│ gasto R$ 1,11 sem retorno proporcional.                                     │
+│   - 'Anúncio de um post da Página                                           │
+│ 2026-07-09-8504ee9cbc10326103b4060578661123': CPA sem conversao registrada, │
+│ gasto R$ 4,09 sem retorno proporcional.                                     │
+│   - 'Anúncio de um post da Página                                           │
+│ 2026-07-10-47b81e7ea7ba25cb120546c522cbfb91': CPA sem conversao registrada, │
+│ gasto R$ 5,50 sem retorno proporcional.                                     │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - Frequencia alta reduz CTR ao longo do tempo (o mesmo publico ja viu o   │
+│ anuncio muitas vezes).                                                      │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Substitua o criativo de 'Juntou, Deu Nisso!                            │
+│ 2026-07-10-d8ba6014f15eaf589543316b5bed7db3' por uma variacao nova (mesmo   │
+│ formato/mensagem, arte diferente).                                          │
+│   2. Considere pausar ou substituir o criativo de 'Anúncio de um post da    │
+│ Página 2026-07-09-97ff563a52f793e3c8663fa5c6960a38'.                        │
+│   3. Considere pausar ou substituir o criativo de 'Anúncio de um post da    │
+│ Página 2026-07-09-8a7a9c977ca32f826574c701def4fcfb'.                        │
+│   4. Considere pausar ou substituir o criativo de 'Anúncio de um post da    │
+│ Página 2026-07-09-4c87d88bb73e6a9a12ebb9499c91c69d'.                        │
+│   5. Considere pausar ou substituir o criativo de 'Anúncio de um post da    │
+│ Página 2026-07-09-8504ee9cbc10326103b4060578661123'.                        │
+│   6. Considere pausar ou substituir o criativo de 'Anúncio de um post da    │
+│ Página 2026-07-10-47b81e7ea7ba25cb120546c522cbfb91'.                        │
+│                                                                             │
+│ Impacto esperado: Renovar criativos cansados tende a recuperar CTR e        │
+│ reduzir CPA.                                                                │
+│ Confianca: MEDIA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌────────────── MEDIA Atingimento da meta — Vou atingir a meta? ──────────────┐
+│ Diagnostico: Nao e possivel prever ainda: faltam vendas importadas e/ou     │
+│ meta_ingressos/data_limite_meta em config_evento.json.                      │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - 0 ingresso(s) registrados no rastreador de vendas.                      │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - Sem ritmo de vendas real e meta definida, qualquer previsao de          │
+│ atingimento seria um chute.                                                 │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Importe vendas com 'python main.py vendas importar --arquivo <csv>' e  │
+│ preencha meta_ingressos/data_limite_meta em config_evento.json.             │
+│                                                                             │
+│ Impacto esperado: Sem isso, o sistema nao consegue projetar o atingimento   │
+│ da meta.                                                                    │
+│ Confianca: BAIXA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌───── BAIXA Campanhas para aumentar orcamento — Qual campanha aumentar? ─────┐
+│ Diagnostico: Nenhuma campanha esta classificada como vencedora no periodo   │
+│ analisado.                                                                  │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - 4 campanha(s) analisada(s), 0 vencedora(s).                             │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - Os KPIs-alvo podem estar mal calibrados, ou nenhuma campanha esta       │
+│ performando bem o suficiente ainda.                                         │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Nao aumente orcamento agora. Revise kpis_alvo em config_evento.json    │
+│ e/ou aguarde mais dados antes de investir mais.                             │
+│                                                                             │
+│ Impacto esperado: Aumentar orcamento sem uma vencedora clara tende a        │
+│ desperdicar verba.                                                          │
+│ Confianca: MEDIA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌───── BAIXA Campanhas para reduzir orcamento — Qual campanha diminuir? ──────┐
+│ Diagnostico: Nenhuma campanha perdedora com severidade moderada no momento  │
+│ (as perdedoras existentes, se houver, ja sao candidatas a desligar).        │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - 0 campanha(s) perdedora(s) no total.                                    │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - Se ha perdedoras, todas ja se enquadram como criticas (candidatas a     │
+│ pausa direta) em vez de reducao parcial.                                    │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Nenhuma acao de reducao parcial necessaria agora — ver 'Campanhas      │
+│ candidatas a pausa' se houver perdedoras criticas.                          │
+│                                                                             │
+│ Impacto esperado: N/A                                                       │
+│ Confianca: MEDIA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────── BAIXA Campanhas candidatas a pausa — Qual campanha desligar? ────────┐
+│ Diagnostico: Nenhuma campanha perdedora em nivel critico no momento.        │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - 0 campanha(s) perdedora(s) no total, nenhuma critica.                   │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - Perdedoras existentes (se houver) ainda tem chance de recuperar com     │
+│ ajuste de orcamento, sem precisar de pausa.                                 │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Nenhuma pausa recomendada agora.                                       │
+│                                                                             │
+│ Impacto esperado: N/A                                                       │
+│ Confianca: MEDIA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌───────────── BAIXA Novo publico sugerido — Qual publico criar? ─────────────┐
+│ Diagnostico: O conjunto 'CAMPANHA - VENDAS ABERTA' tem o melhor CTR entre   │
+│ os publicos analisados (sem conversao comprovada ainda) e tem segmentacao   │
+│ detalhada disponivel para replicar em um teste, com cautela.                │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - Melhor conjunto: 'CAMPANHA - VENDAS ABERTA' — gasto R$ 147,04, CPA sem  │
+│ conversao registrada, ROAS sem receita registrada, CTR 2.8%.                │
+│   - Nenhum conjunto analisado tem retorno comprovado ainda (nenhuma         │
+│ conversao registrada no periodo) — este e o de MELHOR CTR, nao um publico   │
+│ com retorno comprovado.                                                     │
+│   - Perfil de segmentacao: idade 21-65; interesses: Turma do Pagode, Samba, │
+│ Pagode, Shows, eventos ao vivo (evento)                                     │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - A ausencia de conversoes pode ser falta de volume, ou um problema de    │
+│ rastreamento (ver decisao 'Riscos identificados') — nao necessariamente     │
+│ falta de interesse do publico.                                              │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Crie um novo conjunto com segmentacao semelhante a de 'CAMPANHA -      │
+│ VENDAS ABERTA' (mesma faixa etaria/interesses), para nao depender de um     │
+│ unico conjunto.                                                             │
+│   2. Se houver dados de contato dos compradores (apos evoluir a integracao  │
+│ de vendas), teste um publico semelhante (lookalike) a partir da base de     │
+│ compradores reais.                                                          │
+│                                                                             │
+│ Impacto esperado: Incerto ate haver conversoes reais para validar esse      │
+│ publico.                                                                    │
+│ Confianca: BAIXA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────── BAIXA Criativos para repetir/escalar — Qual criativo repetir? ───────┐
+│ Diagnostico: 3 criativo(s) com melhor CTR do periodo — mas nenhum com       │
+│ retorno comprovado ainda (minimo 3 compras por criativo). Repetir sem       │
+│ cautela nao e recomendado.                                                  │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - 'Anúncio de um post da Página                                           │
+│ 2026-07-10-bbe848e1f94d6b357bb9a756c37eff9d' (tipo: VIDEO): CPA sem         │
+│ conversao registrada, ROAS sem receita registrada, CTR 5.2%.                │
+│   - 'Anúncio de um post da Página                                           │
+│ 2026-07-10-1f8326b3cdfcb30d0f73e0ffe271fea8' (tipo: VIDEO): CPA sem         │
+│ conversao registrada, ROAS sem receita registrada, CTR 4.7%.                │
+│   - 'Anúncio de um post da Página                                           │
+│ 2026-07-10-64e4ee90cb3b057b95cc43251807cf5d' (tipo: VIDEO): CPA sem         │
+│ conversao registrada, ROAS sem receita registrada, CTR 4.3%.                │
+│   - Nenhum desses criativos tem retorno comprovado ainda ('Anúncio de um    │
+│ post da Página 2026-07-10-bbe848e1f94d6b357bb9a756c37eff9d': nenhuma        │
+│ conversao registrada no periodo; 'Anúncio de um post da Página              │
+│ 2026-07-10-1f8326b3cdfcb30d0f73e0ffe271fea8': nenhuma conversao registrada  │
+│ no periodo; 'Anúncio de um post da Página                                   │
+│ 2026-07-10-64e4ee90cb3b057b95cc43251807cf5d': nenhuma conversao registrada  │
+│ no periodo) — o ranking usa CTR, nao retorno comprovado.                    │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - O estilo/gancho desses criativos e o que ressoa com o publico, nao      │
+│ apenas a peca especifica.                                                   │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Teste variacoes de 'Anúncio de um post da Página                       │
+│ 2026-07-10-bbe848e1f94d6b357bb9a756c37eff9d' (mesmo estilo/gancho, pequenas │
+│ mudancas de arte ou texto) para escalar sem repetir o anuncio identico.     │
+│   2. Teste variacoes de 'Anúncio de um post da Página                       │
+│ 2026-07-10-1f8326b3cdfcb30d0f73e0ffe271fea8' (mesmo estilo/gancho, pequenas │
+│ mudancas de arte ou texto) para escalar sem repetir o anuncio identico.     │
+│   3. Teste variacoes de 'Anúncio de um post da Página                       │
+│ 2026-07-10-64e4ee90cb3b057b95cc43251807cf5d' (mesmo estilo/gancho, pequenas │
+│ mudancas de arte ou texto) para escalar sem repetir o anuncio identico.     │
+│                                                                             │
+│ Impacto esperado: Incerto ate haver conversoes reais para validar esses     │
+│ criativos.                                                                  │
+│ Confianca: BAIXA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌──────── BAIXA Campanhas para escalar — Qual campanha pode escalar? ─────────┐
+│ Diagnostico: Nenhuma campanha vencedora disponivel para escalar ainda.      │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - 0 de 4 campanhas classificadas como vencedoras.                         │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - Sem uma vencedora comprovada, escalar qualquer campanha agora seria     │
+│ prematuro.                                                                  │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Nao ha campanha pronta para escala agressiva no momento.               │
+│                                                                             │
+│ Impacto esperado: N/A                                                       │
+│ Confianca: MEDIA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌────────── BAIXA Faturamento previsto — Qual faturamento previsto? ──────────┐
+│ Diagnostico: Nao e possivel prever faturamento ainda: faltam vendas         │
+│ importadas e/ou meta/data_limite configuradas.                              │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - R$ 0,00 arrecadados ate agora, conforme vendas importadas.              │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - Sem ritmo de vendas real e meta definida, qualquer projecao de          │
+│ faturamento seria um chute.                                                 │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Importe vendas e configure meta_ingressos/data_limite_meta em          │
+│ config_evento.json.                                                         │
+│                                                                             │
+│ Impacto esperado: Sem isso, nao ha base para projetar receita.              │
+│ Confianca: BAIXA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌───────── BAIXA Ingressos previstos — Quantos ingressos previstos? ──────────┐
+│ Diagnostico: Nao e possivel prever ainda: faltam vendas importadas e/ou     │
+│ meta/data_limite configuradas.                                              │
+│                                                                             │
+│ Evidencias:                                                                 │
+│   - 0 ingresso(s) vendido(s) ate agora.                                     │
+│                                                                             │
+│ Hipoteses:                                                                  │
+│   - Sem ritmo de vendas real e meta definida, qualquer projecao de volume   │
+│ seria um chute.                                                             │
+│                                                                             │
+│ Plano de acao:                                                              │
+│   1. Importe vendas e configure meta_ingressos/data_limite_meta em          │
+│ config_evento.json.                                                         │
+│                                                                             │
+│ Impacto esperado: Sem isso, nao ha projecao de volume de ingressos.         │
+│ Confianca: BAIXA                                                            │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Vereditos por entidade (Head de Growth)
+
+                                   Campanhas                                   
+┌──────────────────────────┬───────────┬──────────────────────────┬───────────┐
+│ Nome                     │ Decisao   │ Motivo                   │ Confianca │
+├──────────────────────────┼───────────┼──────────────────────────┼───────────┤
+│ CAMPANHA - RMKT INSTA    │ Continuar │ Gasto de R$ 7,84 ainda e │ BAIXA     │
+│                          │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+│ CAMPANHA - VENDAS ABERTA │ Excluir   │ R$ 147,04 gastos sem     │ ALTA      │
+│ — PIXEL                  │           │ nenhuma conversao —      │           │
+│                          │           │ muito acima do razoavel  │           │
+│                          │           │ para continuar dando     │           │
+│                          │           │ chance.                  │           │
+│ CAMPANHA - RMKT INSTA —  │ Excluir   │ R$ 47,60 gastos sem      │ ALTA      │
+│ PIXEL                    │           │ nenhuma conversao —      │           │
+│                          │           │ muito acima do razoavel  │           │
+│                          │           │ para continuar dando     │           │
+│                          │           │ chance.                  │           │
+│ CAMPANHA - RMKT LISTA    │ Continuar │ Gasto de R$ 6,00 ainda e │ BAIXA     │
+│                          │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+└──────────────────────────┴───────────┴──────────────────────────┴───────────┘
+                             Conjuntos de anuncios                             
+┌──────────────────────────┬───────────┬──────────────────────────┬───────────┐
+│ Nome                     │ Decisao   │ Motivo                   │ Confianca │
+├──────────────────────────┼───────────┼──────────────────────────┼───────────┤
+│ CAMPANHA - RMKT INSTA    │ Continuar │ Gasto de R$ 7,84 ainda e │ BAIXA     │
+│                          │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+│ CAMPANHA - VENDAS ABERTA │ Excluir   │ R$ 147,04 gastos sem     │ ALTA      │
+│                          │           │ nenhuma conversao —      │           │
+│                          │           │ muito acima do razoavel  │           │
+│                          │           │ para continuar dando     │           │
+│                          │           │ chance.                  │           │
+│ CAMPANHA - RMKT INSTA    │ Excluir   │ R$ 47,60 gastos sem      │ ALTA      │
+│                          │           │ nenhuma conversao —      │           │
+│                          │           │ muito acima do razoavel  │           │
+│                          │           │ para continuar dando     │           │
+│                          │           │ chance.                  │           │
+│ CAMPANHA - RMKT LISTA    │ Continuar │ Gasto de R$ 6,00 ainda e │ BAIXA     │
+│                          │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+└──────────────────────────┴───────────┴──────────────────────────┴───────────┘
+                                   Anuncios                                    
+┌──────────────────────────┬───────────┬──────────────────────────┬───────────┐
+│ Nome                     │ Decisao   │ Motivo                   │ Confianca │
+├──────────────────────────┼───────────┼──────────────────────────┼───────────┤
+│ CAMPANHA - RMKT INSTA    │ Continuar │ Gasto de R$ 2,41 ainda e │ BAIXA     │
+│                          │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+│ CAMPANHA - RMKT INSTA —  │ Continuar │ Gasto de R$ 0,23 ainda e │ BAIXA     │
+│ NOTICIA                  │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+│ CAMPANHA - RMKT INSTA —  │ Continuar │ Gasto de R$ 1,11 ainda e │ BAIXA     │
+│ PARE                     │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+│ CAMPANHA - RMKT INSTA —  │ Continuar │ Gasto de R$ 4,09 ainda e │ BAIXA     │
+│ ESGOTAMENTO              │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+│ CAMPANHA - PARE          │ Continuar │ Gasto de R$ 5,50 ainda e │ BAIXA     │
+│                          │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+│ CAMPANHA - NOTICIA       │ Continuar │ Gasto de R$ 7,22 ainda e │ BAIXA     │
+│                          │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+│ CAMPANHA - VENDA ABERTA  │ Pausar    │ R$ 27,67 gastos sem      │ MEDIA     │
+│                          │           │ nenhuma conversao ate    │           │
+│                          │           │ agora.                   │           │
+│ CAMPANHA - VIRADA DE     │ Continuar │ Gasto de R$ 14,63 ainda  │ BAIXA     │
+│ LOTE                     │           │ e baixo para julgar —    │           │
+│                          │           │ sem conversao, mas       │           │
+│                          │           │ tambem sem volume        │           │
+│                          │           │ suficiente para          │           │
+│                          │           │ descartar.               │           │
+│ CAMPANHA - ESGOTAMENTO   │ Continuar │ Gasto de R$ 2,13 ainda e │ BAIXA     │
+│                          │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+│ CAMPANHA - AREA VIP      │ Pausar    │ R$ 32,46 gastos sem      │ MEDIA     │
+│                          │           │ nenhuma conversao ate    │           │
+│                          │           │ agora.                   │           │
+│ CAMPANHA - VENDA ABERTA  │ Continuar │ Gasto de R$ 11,76 ainda  │ BAIXA     │
+│ — Cópia                  │           │ e baixo para julgar —    │           │
+│                          │           │ sem conversao, mas       │           │
+│                          │           │ tambem sem volume        │           │
+│                          │           │ suficiente para          │           │
+│                          │           │ descartar.               │           │
+│ CAMPANHA - RMKT INSTA —  │ Continuar │ Gasto de R$ 17,00 ainda  │ BAIXA     │
+│ PARE                     │           │ e baixo para julgar —    │           │
+│                          │           │ sem conversao, mas       │           │
+│                          │           │ tambem sem volume        │           │
+│                          │           │ suficiente para          │           │
+│                          │           │ descartar.               │           │
+│ CAMPANHA - RMKT INSTA —  │ Continuar │ Gasto de R$ 19,59 ainda  │ BAIXA     │
+│ ESGOTAMENTO              │           │ e baixo para julgar —    │           │
+│                          │           │ sem conversao, mas       │           │
+│                          │           │ tambem sem volume        │           │
+│                          │           │ suficiente para          │           │
+│                          │           │ descartar.               │           │
+│ CAMPANHA - RMKT INSTA —  │ Continuar │ Gasto de R$ 0,07 ainda e │ BAIXA     │
+│ NOTICIA                  │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+│ CAMPANHA - RMKT INSTA    │ Continuar │ Gasto de R$ 10,94 ainda  │ BAIXA     │
+│                          │           │ e baixo para julgar —    │           │
+│                          │           │ sem conversao, mas       │           │
+│                          │           │ tambem sem volume        │           │
+│                          │           │ suficiente para          │           │
+│                          │           │ descartar.               │           │
+│ CAMPANHA - VIDEO         │ Excluir   │ R$ 45,67 gastos sem      │ ALTA      │
+│                          │           │ nenhuma conversao —      │           │
+│                          │           │ muito acima do razoavel  │           │
+│                          │           │ para continuar dando     │           │
+│                          │           │ chance.                  │           │
+│ CAMPANHA - RMKT LISTA    │ Continuar │ Gasto de R$ 1,80 ainda e │ BAIXA     │
+│                          │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+│ CAMPANHA - RMKT LISTA —1 │ Continuar │ Gasto de R$ 4,20 ainda e │ BAIXA     │
+│                          │           │ baixo para julgar — sem  │           │
+│                          │           │ conversao, mas tambem    │           │
+│                          │           │ sem volume suficiente    │           │
+│                          │           │ para descartar.          │           │
+└──────────────────────────┴───────────┴──────────────────────────┴───────────┘
+                                   Publicos                                    
+┌────────────────────────┬────────────────┬───────────────────────┬───────────┐
+│ Nome                   │ Decisao        │ Motivo                │ Confianca │
+├────────────────────────┼────────────────┼───────────────────────┼───────────┤
+│ Segmentacao do         │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ conjunto               │                │ mudar ainda (gasto R$ │           │
+│ 120249694369080660     │                │ 7,84, 0               │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 0.1%, frequencia      │           │
+│                        │                │ 1.01) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Segmentacao do         │ Excluir        │ R$ 147,04 gastos sem  │ MEDIA     │
+│ conjunto               │                │ nenhuma conversao —   │           │
+│ 120249717856890660     │                │ considere excluir     │           │
+│                        │                │ esse ativo do proximo │           │
+│                        │                │ ciclo de testes.      │           │
+│ Segmentacao do         │ Excluir        │ R$ 47,60 gastos sem   │ MEDIA     │
+│ conjunto               │                │ nenhuma conversao —   │           │
+│ 120249718178670660     │                │ considere excluir     │           │
+│                        │                │ esse ativo do proximo │           │
+│                        │                │ ciclo de testes.      │           │
+│ Segmentacao do         │ Criar variacao │ Frequencia 3.47 ja no │ ALTA      │
+│ conjunto               │                │ limite (3.0) — sinal  │           │
+│ 120249728099580660     │                │ de saturacao. Crie    │           │
+│                        │                │ uma variacao antes    │           │
+│                        │                │ que o desempenho      │           │
+│                        │                │ caia.                 │           │
+└────────────────────────┴────────────────┴───────────────────────┴───────────┘
+                                   Criativos                                   
+┌────────────────────────┬────────────────┬───────────────────────┬───────────┐
+│ Nome                   │ Decisao        │ Motivo                │ Confianca │
+├────────────────────────┼────────────────┼───────────────────────┼───────────┤
+│ Anúncio de um post da  │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ Página                 │                │ mudar ainda (gasto R$ │           │
+│ 2026-07-09-97ff563a52… │                │ 2,41, 0               │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 0.1%, frequencia      │           │
+│                        │                │ 1.02) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Anúncio de um post da  │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ Página                 │                │ mudar ainda (gasto R$ │           │
+│ 2026-07-09-8a7a9c977c… │                │ 0,23, 0               │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 0.5%, frequencia      │           │
+│                        │                │ 1.00) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Anúncio de um post da  │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ Página                 │                │ mudar ainda (gasto R$ │           │
+│ 2026-07-09-4c87d88bb7… │                │ 1,11, 0               │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 0.1%, frequencia      │           │
+│                        │                │ 1.00) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Anúncio de um post da  │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ Página                 │                │ mudar ainda (gasto R$ │           │
+│ 2026-07-09-8504ee9cbc… │                │ 4,09, 0               │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 0.0%, frequencia      │           │
+│                        │                │ 1.00) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Anúncio de um post da  │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ Página                 │                │ mudar ainda (gasto R$ │           │
+│ 2026-07-10-47b81e7ea7… │                │ 5,50, 0               │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 3.7%, frequencia      │           │
+│                        │                │ 1.10) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Anúncio de um post da  │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ Página                 │                │ mudar ainda (gasto R$ │           │
+│ 2026-07-10-1f8326b3cd… │                │ 7,22, 0               │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 4.7%, frequencia      │           │
+│                        │                │ 1.13) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Juntou, Deu Nisso!     │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ 2026-07-10-721f4ec3a1… │                │ mudar ainda (gasto R$ │           │
+│                        │                │ 27,67, 0              │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 1.4%, frequencia      │           │
+│                        │                │ 1.72) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Juntou, Deu Nisso!     │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ 2026-07-10-3cce8d5a8f… │                │ mudar ainda (gasto R$ │           │
+│                        │                │ 14,63, 0              │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 2.2%, frequencia      │           │
+│                        │                │ 1.19) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Anúncio de um post da  │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ Página                 │                │ mudar ainda (gasto R$ │           │
+│ 2026-07-10-bbe848e1f9… │                │ 2,13, 0               │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 5.2%, frequencia      │           │
+│                        │                │ 1.09) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Juntou, Deu Nisso!     │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ 2026-07-10-8befbd779d… │                │ mudar ainda (gasto R$ │           │
+│                        │                │ 32,46, 0              │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 2.4%, frequencia      │           │
+│                        │                │ 1.47) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Juntou, Deu Nisso!     │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ 2026-07-10-fdb77b6ba1… │                │ mudar ainda (gasto R$ │           │
+│                        │                │ 11,76, 0              │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 4.2%, frequencia      │           │
+│                        │                │ 1.17) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Anúncio de um post da  │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ Página                 │                │ mudar ainda (gasto R$ │           │
+│ 2026-07-10-b7935baf14… │                │ 17,00, 0              │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 1.6%, frequencia      │           │
+│                        │                │ 1.50) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Anúncio de um post da  │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ Página                 │                │ mudar ainda (gasto R$ │           │
+│ 2026-07-10-a0945c254f… │                │ 19,59, 0              │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 0.7%, frequencia      │           │
+│                        │                │ 1.39) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Anúncio de um post da  │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ Página                 │                │ mudar ainda (gasto R$ │           │
+│ 2026-07-10-e5e4b221d8… │                │ 0,07, 0               │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 0.0%, frequencia      │           │
+│                        │                │ 1.33) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Juntou, Deu Nisso!     │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ 2026-07-10-1bf6c6ccd7… │                │ mudar ainda (gasto R$ │           │
+│                        │                │ 10,94, 0              │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 2.2%, frequencia      │           │
+│                        │                │ 1.04) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Anúncio de um post da  │ Excluir        │ R$ 45,67 gastos sem   │ MEDIA     │
+│ Página                 │                │ nenhuma conversao —   │           │
+│ 2026-07-10-64e4ee90cb… │                │ considere excluir     │           │
+│                        │                │ esse ativo do proximo │           │
+│                        │                │ ciclo de testes.      │           │
+│ Juntou, Deu Nisso!     │ Continuar      │ Sem sinal forte para  │ BAIXA     │
+│ 2026-07-10-478e6a9043… │                │ mudar ainda (gasto R$ │           │
+│                        │                │ 1,80, 0               │           │
+│                        │                │ conversao(oes), CPA   │           │
+│                        │                │ sem conversao, ROAS   │           │
+│                        │                │ sem receita, CTR      │           │
+│                        │                │ 1.4%, frequencia      │           │
+│                        │                │ 2.00) — continue      │           │
+│                        │                │ monitorando.          │           │
+│ Juntou, Deu Nisso!     │ Criar variacao │ Frequencia 3.14 ja no │ ALTA      │
+│ 2026-07-10-d8ba6014f1… │                │ limite (3.0) — sinal  │           │
+│                        │                │ de saturacao. Crie    │           │
+│                        │                │ uma variacao antes    │           │
+│                        │                │ que o desempenho      │           │
+│                        │                │ caia.                 │           │
+└────────────────────────┴────────────────┴───────────────────────┴───────────┘

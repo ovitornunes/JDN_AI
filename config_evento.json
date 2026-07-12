@@ -1,0 +1,56 @@
+{
+  "evento": {
+    "nome": "Juntou Deu Nisso",
+    "data_evento": "2026-08-15",
+    "local": "fabica do samba",
+    "cidade": "são paulo",
+    "estado": "são pualo"
+  },
+  "meta_vendas": {
+    "meta_ingressos": 3500,
+    "ingressos_vendidos_ate_agora": 445,
+    "data_inicio_vendas": "2026-07-21",
+    "data_limite_meta": "2026-08-15",
+    "preco_medio_ingresso": 50.0,
+    "lotes": [
+      {
+        "nome": "1º Lote",
+        "preco": 0.0,
+        "quantidade_disponivel": 0,
+        "data_inicio": "AAAA-MM-DD",
+        "data_fim": "AAAA-MM-DD"
+      }
+    ]
+  },
+  "vendas_manuais": {
+    "vendas_acumuladas": 445,
+    "vendas_hoje": 0,
+    "faturamento_acumulado": 22250.0,
+    "ticket_medio": 50.0,
+    "teto_trafego": 0.0,
+    "investimento_acumulado": 0.0
+  },
+  "orcamento": {
+    "orcamento_total_ads": 31000.0,
+    "orcamento_diario_medio": 700.0,
+    "moeda": "BRL"
+  },
+  "meta_ads": {
+    "ad_account_id": "act_XXXXXXXXXXXX",
+    "business_id": "",
+    "pixel_id": "1337869537904322",
+    "campanhas_ativas_ids": []
+  },
+  "publico": {
+    "faixa_etaria_min": 18,
+    "faixa_etaria_max": 45,
+    "localizacoes": ["são paulo"],
+    "interesses": ["samba", "show", "pagode"]
+  },
+  "kpis_alvo": {
+    "cpa_maximo_aceitavel": 15.0,
+    "ctr_minimo_aceitavel": 1.0,
+    "roas_minimo_aceitavel": 3.0,
+    "frequencia_maxima_aceitavel": 3.0
+  }
+}

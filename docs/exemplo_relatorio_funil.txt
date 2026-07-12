@@ -1,0 +1,101 @@
+[ESTE E UM EXEMPLO COM DADOS 100% SIMULADOS, GERADO PARA VALIDAR O FORMATO DO RELATORIO.]
+[NAO REFLETE A CONTA REAL DO EVENTO.]
+
+===========================
+RELATORIO DIARIO DO FUNIL
+(modo sem Purchase — Meta Ads + Meta Pixel + dados manuais)
+===========================
+
+Data: 2026-07-11
+
+-------------------------
+O que esta melhorando
+-------------------------
+  - CTR: 1.50 -> 1.90 (+26.7%)
+  - CPM: 12.80 -> 10.30 (-19.5%)
+  - Custo por AddToCart: 5.10 -> 4.40 (-13.7%)
+  - Custo por InitiateCheckout: 16.20 -> 14.73 (-9.1%)
+  - Taxa pagina -> carrinho: 18.20 -> 20.80 (+14.3%)
+
+-------------------------
+O que esta piorando
+-------------------------
+  - CPC: 0.48 -> 0.55 (+14.6%)
+  - Frequencia: 1.40 -> 1.68 (+20.0%)
+  - Custo por ViewContent: 0.85 -> 0.92 (+8.2%)
+
+-------------------------
+Melhores e piores
+-------------------------
+Melhor campanha: [Campanhas] CAMPANHA - REMARKETING QUENTE: Escalar (ALTA) — CPA R$ 16,00 e ROAS 5.62 dentro da meta, com espaco de frequencia (2.50 de 3.0) — aumente o investimento.
+Pior campanha: [Campanhas] CAMPANHA - FRIO AMPLO: Excluir (ALTA) — R$ 600,00 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+Melhor conjunto: [Conjuntos de anuncios] CONJUNTO - INTERESSE PAGODE: Duplicar (ALTA) — CPA R$ 20,00 e ROAS 4.50 dentro da meta, mas frequencia 3.80 ja no limite (3.0) — duplique para um publico novo em vez de aumentar o mesmo.
+Melhor anuncio: [Anuncios] Anuncio Carrossel Line-up: Escalar (ALTA) — CPA R$ 11,25 e ROAS 8.00 dentro da meta, com espaco de frequencia (2.10 de 3.0) — aumente o investimento.
+
+-------------------------
+Sinais de fadiga (criativos) e saturacao (publicos)
+-------------------------
+Fadiga criativa:
+  - Video - Chamada Lote 3 (v1): Frequencia 4.20 ja no limite (3.0) — sinal de saturacao. Crie uma variacao antes que o desempenho caia.
+Saturacao de publico:
+  - Interesse: Shows de Pagode 25-40: Frequencia 3.80 ja no limite (3.0) — sinal de saturacao. Crie uma variacao antes que o desempenho caia.
+
+-------------------------
+Gargalo do funil
+-------------------------
+  Pagina -> Carrinho (AddToCart) tem a menor taxa de passagem entre os estagios medidos (20.8%).
+  Confianca: ALTA
+
+-------------------------
+O que escalar
+-------------------------
+  - [Campanhas] CAMPANHA - REMARKETING QUENTE: Escalar (ALTA) — CPA R$ 16,00 e ROAS 5.62 dentro da meta, com espaco de frequencia (2.50 de 3.0) — aumente o investimento.
+  - [Conjuntos de anuncios] CONJUNTO - REMARKETING SITE: Escalar (ALTA) — CPA R$ 16,00 e ROAS 5.62 dentro da meta, com espaco de frequencia (2.50 de 3.0) — aumente o investimento.
+  - [Anuncios] Anuncio Carrossel Line-up: Escalar (ALTA) — CPA R$ 11,25 e ROAS 8.00 dentro da meta, com espaco de frequencia (2.10 de 3.0) — aumente o investimento.
+
+-------------------------
+O que manter
+-------------------------
+  0 entidade(s) sem sinal forte de mudanca — manter como esta e monitorar.
+
+-------------------------
+O que reduzir
+-------------------------
+  - [Campanhas] CAMPANHA - FRIO AMPLO: Excluir (ALTA) — R$ 600,00 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+  - [Campanhas] CAMPANHA - LOOKALIKE 1%: Pausar (ALTA) — CPA e ROAS fora da meta com gasto relevante (gasto R$ 250,00, 3 conversao(oes), CPA R$ 83,33, ROAS 1.08, CTR 2.0%, frequencia 2.00) — pause e reavalie antes de continuar investindo.
+  - [Anuncios] Anuncio Video Lote 3: Reduzir orcamento (MEDIA) — CPA e ROAS fora da meta (gasto R$ 350,00, 10 conversao(oes), CPA R$ 35,00, ROAS 2.57, CTR 1.4%, frequencia 4.20), mas ainda com pouco gasto acumulado — reduza e reavalie em poucos dias antes de pausar de vez.
+
+-------------------------
+O que observar (confianca baixa — acompanhar antes de agir com forca)
+-------------------------
+  Nada em zona de duvida no momento.
+
+-------------------------
+O que testar
+-------------------------
+  - [Conjuntos de anuncios] CONJUNTO - INTERESSE PAGODE: Duplicar (ALTA) — CPA R$ 20,00 e ROAS 4.50 dentro da meta, mas frequencia 3.80 ja no limite (3.0) — duplique para um publico novo em vez de aumentar o mesmo.
+  - [Publicos] Interesse: Shows de Pagode 25-40: Criar variacao (ALTA) — Frequencia 3.80 ja no limite (3.0) — sinal de saturacao. Crie uma variacao antes que o desempenho caia.
+  - [Publicos] CONJUNTO - REMARKETING SITE: Duplicar (MEDIA) — Ja provou retorno (ROAS 5.62, 50 conversao(oes)) — duplique esse formato/segmentacao em uma nova campanha ou conjunto.
+  - [Criativos] Video - Chamada Lote 3 (v1): Criar variacao (ALTA) — Frequencia 4.20 ja no limite (3.0) — sinal de saturacao. Crie uma variacao antes que o desempenho caia.
+  - [Criativos] Carrossel - Line-up completo: Duplicar (MEDIA) — Ja provou retorno (ROAS 8.00, 40 conversao(oes)) — duplique esse formato/segmentacao em uma nova campanha ou conjunto.
+
+-------------------------
+O que verificar no rastreamento
+-------------------------
+  - Pixel: Nao verificado (Meta nao conectada, ou sem pixel associado a conta).
+
+-------------------------
+Ritmo de vendas (dados manuais — nao atribuidos a campanhas)
+-------------------------
+  Vendidos: 1200 / Meta: 3500 / Faltam: 2300
+  Dias restantes: 35
+  Media diaria necessaria: 65.7
+  Vendas hoje: 45 — ABAIXO do ritmo necessario
+
+-------------------------
+Investimento x resultado geral (visao de conta — nao por campanha)
+-------------------------
+  Investimento acumulado: R$ 8.000,00
+  Faturamento acumulado: R$ 60.000,00
+  ROI geral: 7.50
+  Custo medio por venda: R$ 6,67

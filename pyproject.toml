@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jdn-ai-manager"
+version = "0.1.0"
+description = "Gestor inteligente de marketing e vendas para o evento Juntou Deu Nisso."
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]

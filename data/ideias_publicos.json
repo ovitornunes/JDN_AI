@@ -1,0 +1,339 @@
+{
+  "gerado_em": "2026-07-12T00:58:37.885081",
+  "interesses_por_categoria": {
+    "Musica": [
+      {
+        "categoria": "Musica",
+        "termo_buscado": "Pagode",
+        "encontrado": true,
+        "id": "6003447997477",
+        "nome_confirmado": "Pagode",
+        "tamanho_audiencia_min": 22786445,
+        "tamanho_audiencia_max": 26796860,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Musica",
+        "termo_buscado": "Samba",
+        "encontrado": true,
+        "id": "6003302709853",
+        "nome_confirmado": "Samba",
+        "tamanho_audiencia_min": 62930935,
+        "tamanho_audiencia_max": 74006780,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Musica",
+        "termo_buscado": "Samba de raiz",
+        "encontrado": false,
+        "id": null,
+        "nome_confirmado": null,
+        "tamanho_audiencia_min": null,
+        "tamanho_audiencia_max": null,
+        "nota": "Nao encontrado com esse nome exato — confirmar no Gerenciador de Anuncios antes de usar."
+      },
+      {
+        "categoria": "Musica",
+        "termo_buscado": "Pagode romantico",
+        "encontrado": false,
+        "id": null,
+        "nome_confirmado": null,
+        "tamanho_audiencia_min": null,
+        "tamanho_audiencia_max": null,
+        "nota": "Nao encontrado com esse nome exato — confirmar no Gerenciador de Anuncios antes de usar."
+      },
+      {
+        "categoria": "Musica",
+        "termo_buscado": "Roda de samba",
+        "encontrado": false,
+        "id": null,
+        "nome_confirmado": null,
+        "tamanho_audiencia_min": null,
+        "tamanho_audiencia_max": null,
+        "nota": "Nao encontrado com esse nome exato — confirmar no Gerenciador de Anuncios antes de usar."
+      },
+      {
+        "categoria": "Musica",
+        "termo_buscado": "Musica ao vivo",
+        "encontrado": false,
+        "id": null,
+        "nome_confirmado": null,
+        "tamanho_audiencia_min": null,
+        "tamanho_audiencia_max": null,
+        "nota": "Nao encontrado com esse nome exato — confirmar no Gerenciador de Anuncios antes de usar."
+      },
+      {
+        "categoria": "Musica",
+        "termo_buscado": "Show ao vivo",
+        "encontrado": false,
+        "id": null,
+        "nome_confirmado": null,
+        "tamanho_audiencia_min": null,
+        "tamanho_audiencia_max": null,
+        "nota": "Nao encontrado com esse nome exato — confirmar no Gerenciador de Anuncios antes de usar."
+      },
+      {
+        "categoria": "Musica",
+        "termo_buscado": "Eventos musicais",
+        "encontrado": false,
+        "id": null,
+        "nome_confirmado": null,
+        "tamanho_audiencia_min": null,
+        "tamanho_audiencia_max": null,
+        "nota": "Nao encontrado com esse nome exato — confirmar no Gerenciador de Anuncios antes de usar."
+      },
+      {
+        "categoria": "Musica",
+        "termo_buscado": "Festival de musica",
+        "encontrado": true,
+        "id": "6003108826384",
+        "nome_confirmado": "Festivais de música (eventos)",
+        "tamanho_audiencia_min": 293265824,
+        "tamanho_audiencia_max": 344880610,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Musica",
+        "termo_buscado": "Casa de shows",
+        "encontrado": true,
+        "id": "6003209957486",
+        "nome_confirmado": "Casa de shows",
+        "tamanho_audiencia_min": 8078630,
+        "tamanho_audiencia_max": 9500470,
+        "nota": "Confirmado na Meta — pronto para testar."
+      }
+    ],
+    "Entretenimento": [
+      {
+        "categoria": "Entretenimento",
+        "termo_buscado": "Baladas",
+        "encontrado": true,
+        "id": "6003247890613",
+        "nome_confirmado": "Baladas (música)",
+        "tamanho_audiencia_min": 103399718,
+        "tamanho_audiencia_max": 121598069,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Entretenimento",
+        "termo_buscado": "Vida noturna",
+        "encontrado": true,
+        "id": "6003375995381",
+        "nome_confirmado": "vida noturna (bares, clubes e vida noturna)",
+        "tamanho_audiencia_min": 59515902,
+        "tamanho_audiencia_max": 69990701,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Entretenimento",
+        "termo_buscado": "Happy Hour",
+        "encontrado": true,
+        "id": "6003474365964",
+        "nome_confirmado": "Happy hour (bebidas alcoólicas)",
+        "tamanho_audiencia_min": 26572151,
+        "tamanho_audiencia_max": 31248850,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Entretenimento",
+        "termo_buscado": "Bares",
+        "encontrado": true,
+        "id": "6003156321008",
+        "nome_confirmado": "Bares (bares, clubes e vida noturna)",
+        "tamanho_audiencia_min": 294046380,
+        "tamanho_audiencia_max": 345798543,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Entretenimento",
+        "termo_buscado": "Churrasco",
+        "encontrado": true,
+        "id": "6003435096731",
+        "nome_confirmado": "Churrasco (cooking)",
+        "tamanho_audiencia_min": 348044897,
+        "tamanho_audiencia_max": 409300800,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Entretenimento",
+        "termo_buscado": "Eventos",
+        "encontrado": true,
+        "id": "6010924093432",
+        "nome_confirmado": "eventos ao vivo (evento)",
+        "tamanho_audiencia_min": 955524030,
+        "tamanho_audiencia_max": 1123696260,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Entretenimento",
+        "termo_buscado": "Festivais",
+        "encontrado": true,
+        "id": "6003108826384",
+        "nome_confirmado": "Festivais de música (eventos)",
+        "tamanho_audiencia_min": 293265824,
+        "tamanho_audiencia_max": 344880610,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Entretenimento",
+        "termo_buscado": "Open Bar",
+        "encontrado": true,
+        "id": "6003268182136",
+        "nome_confirmado": "Reality shows (filmes e televisão)",
+        "tamanho_audiencia_min": 520518945,
+        "tamanho_audiencia_max": 612130280,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Entretenimento",
+        "termo_buscado": "Food Truck",
+        "encontrado": true,
+        "id": "6003268182136",
+        "nome_confirmado": "Reality shows (filmes e televisão)",
+        "tamanho_audiencia_min": 520518945,
+        "tamanho_audiencia_max": 612130280,
+        "nota": "Confirmado na Meta — pronto para testar."
+      }
+    ],
+    "Comportamento (aproximado — confirmar categoria exata no Gerenciador)": [
+      {
+        "categoria": "Comportamento (aproximado — confirmar categoria exata no Gerenciador)",
+        "termo_buscado": "Compra de ingressos online",
+        "encontrado": false,
+        "id": null,
+        "nome_confirmado": null,
+        "tamanho_audiencia_min": null,
+        "tamanho_audiencia_max": null,
+        "nota": "Nao encontrado com esse nome exato — confirmar no Gerenciador de Anuncios antes de usar."
+      },
+      {
+        "categoria": "Comportamento (aproximado — confirmar categoria exata no Gerenciador)",
+        "termo_buscado": "Eventos presenciais",
+        "encontrado": false,
+        "id": null,
+        "nome_confirmado": null,
+        "tamanho_audiencia_min": null,
+        "tamanho_audiencia_max": null,
+        "nota": "Nao encontrado com esse nome exato — confirmar no Gerenciador de Anuncios antes de usar."
+      },
+      {
+        "categoria": "Comportamento (aproximado — confirmar categoria exata no Gerenciador)",
+        "termo_buscado": "Casas de show",
+        "encontrado": false,
+        "id": null,
+        "nome_confirmado": null,
+        "tamanho_audiencia_min": null,
+        "tamanho_audiencia_max": null,
+        "nota": "Nao encontrado com esse nome exato — confirmar no Gerenciador de Anuncios antes de usar."
+      },
+      {
+        "categoria": "Comportamento (aproximado — confirmar categoria exata no Gerenciador)",
+        "termo_buscado": "Festivais",
+        "encontrado": true,
+        "id": "6003108826384",
+        "nome_confirmado": "Festivais de música (eventos)",
+        "tamanho_audiencia_min": 293265824,
+        "tamanho_audiencia_max": 344880610,
+        "nota": "Confirmado na Meta — pronto para testar."
+      },
+      {
+        "categoria": "Comportamento (aproximado — confirmar categoria exata no Gerenciador)",
+        "termo_buscado": "Musica ao vivo",
+        "encontrado": false,
+        "id": null,
+        "nome_confirmado": null,
+        "tamanho_audiencia_min": null,
+        "tamanho_audiencia_max": null,
+        "nota": "Nao encontrado com esse nome exato — confirmar no Gerenciador de Anuncios antes de usar."
+      },
+      {
+        "categoria": "Comportamento (aproximado — confirmar categoria exata no Gerenciador)",
+        "termo_buscado": "Aplicativos de musica",
+        "encontrado": false,
+        "id": null,
+        "nome_confirmado": null,
+        "tamanho_audiencia_min": null,
+        "tamanho_audiencia_max": null,
+        "nota": "Nao encontrado com esse nome exato — confirmar no Gerenciador de Anuncios antes de usar."
+      }
+    ]
+  },
+  "tipos_publico": [
+    {
+      "nome": "Publico amplo",
+      "motivo": "Sem segmentacao manual, deixa o algoritmo encontrar quem converte."
+    },
+    {
+      "nome": "Advantage+ audience",
+      "motivo": "Segmentacao automatica da Meta, funciona melhor com volume de conversao."
+    },
+    {
+      "nome": "Lookalike 1%",
+      "motivo": "Publico mais parecido possivel com sua base de origem (maior qualidade, menor alcance)."
+    },
+    {
+      "nome": "Lookalike 2%",
+      "motivo": "Expande um pouco o alcance mantendo boa semelhanca."
+    },
+    {
+      "nome": "Lookalike 5%",
+      "motivo": "Maior alcance, semelhanca mais generica — bom para escalar depois que os menores validarem."
+    },
+    {
+      "nome": "Remarketing 7 dias",
+      "motivo": "Quem interagiu recentemente — maior intencao, menor volume."
+    },
+    {
+      "nome": "Remarketing 30 dias",
+      "motivo": "Janela intermediaria de remarketing, equilibra volume e intencao."
+    },
+    {
+      "nome": "Remarketing 90 dias",
+      "motivo": "Janela ampla, mais volume, intencao mais fria."
+    },
+    {
+      "nome": "Engajamento Instagram",
+      "motivo": "Quem interagiu com o perfil do Instagram (curtiu, comentou, salvou, visitou o perfil)."
+    },
+    {
+      "nome": "Engajamento Facebook",
+      "motivo": "Quem interagiu com a Pagina do Facebook."
+    },
+    {
+      "nome": "Pessoas que assistiram videos",
+      "motivo": "Quem assistiu uma % dos seus videos — sinal de interesse no conteudo."
+    },
+    {
+      "nome": "Publico de ViewContent",
+      "motivo": "Quem visitou a pagina do ingresso mas nao avancou."
+    },
+    {
+      "nome": "Publico de AddToCart",
+      "motivo": "Quem chegou a adicionar o ingresso ao carrinho — alta intencao."
+    },
+    {
+      "nome": "Publico de InitiateCheckout",
+      "motivo": "Quem iniciou o pagamento mas nao concluiu — o publico mais proximo da compra."
+    },
+    {
+      "nome": "Publico de Purchase (quando houver volume)",
+      "motivo": "Compradores reais — base para exclusao ou lookalike de compradores."
+    },
+    {
+      "nome": "Clientes antigos",
+      "motivo": "Se houver base de eventos anteriores, costuma converter melhor que publico frio."
+    },
+    {
+      "nome": "Lista de compradores (upload)",
+      "motivo": "Lista propria de compradores, se disponivel fora da Meta."
+    },
+    {
+      "nome": "Lista de leads (upload)",
+      "motivo": "Lista propria de interessados/leads, se disponivel fora da Meta."
+    },
+    {
+      "nome": "Visitantes do site",
+      "motivo": "Todo mundo que visitou o site — janela mais ampla de remarketing geral."
+    }
+  ]
+}

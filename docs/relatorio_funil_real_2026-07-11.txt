@@ -1,0 +1,117 @@
+===========================
+RELATORIO DIARIO DO FUNIL
+(Purchase como conversao principal — funil e dados manuais como apoio)
+===========================
+
+Data: 2026-07-11
+
+-------------------------
+Metricas gerais
+-------------------------
+Gasto hoje: R$ 522,93
+Gasto ultimos 7 dias: R$ 208,48
+Compras (Purchase): 0
+CPA: sem compra registrada
+Receita atribuida (Purchase): R$ 0,00
+ROAS: sem receita confirmada
+CTR: 1.8%
+CPC: R$ 0,56
+CPM: R$ 9,88
+Frequencia: 1.42
+ViewContent: 1310
+AddToCart: 102
+InitiateCheckout: 60
+Custo por InitiateCheckout: R$ 3,47
+
+-------------------------
+O que esta melhorando
+-------------------------
+  Nenhuma metrica com melhora clara no periodo (ou dados insuficientes para comparar).
+
+-------------------------
+O que esta piorando
+-------------------------
+  Nenhuma metrica com piora clara no periodo (ou dados insuficientes para comparar).
+
+-------------------------
+Melhores e piores
+-------------------------
+Melhor campanha: Nenhuma com sinal claro de destaque ainda.
+Pior campanha: [Campanhas] CAMPANHA - VENDAS ABERTA — PIXEL: Excluir (ALTA) — R$ 147,04 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+Melhor conjunto: Nenhum com sinal claro de destaque ainda.
+Melhor anuncio: Nenhum com sinal claro de destaque ainda.
+
+-------------------------
+Sinais de fadiga (criativos) e saturacao (publicos)
+-------------------------
+Fadiga criativa:
+  - Juntou, Deu Nisso! 2026-07-10-d8ba6014f15eaf589543316b5bed7db3: Frequencia 3.14 ja no limite (3.0) — sinal de saturacao. Crie uma variacao antes que o desempenho caia.
+Saturacao de publico:
+  - Segmentacao do conjunto 120249728099580660: Frequencia 3.47 ja no limite (3.0) — sinal de saturacao. Crie uma variacao antes que o desempenho caia.
+
+-------------------------
+Gargalo do funil
+-------------------------
+  Pagina -> Carrinho (AddToCart) tem a menor taxa de passagem entre os estagios medidos (7.8%).
+  Confianca: ALTA
+
+-------------------------
+O que escalar
+-------------------------
+  Nada pronto para escalar agressivamente ainda.
+
+-------------------------
+O que manter
+-------------------------
+  36 entidade(s) sem sinal forte de mudanca — manter como esta e monitorar.
+
+-------------------------
+O que reduzir
+-------------------------
+  - [Campanhas] CAMPANHA - VENDAS ABERTA — PIXEL: Excluir (ALTA) — R$ 147,04 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+  - [Campanhas] CAMPANHA - RMKT INSTA — PIXEL: Excluir (ALTA) — R$ 47,60 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+  - [Conjuntos de anuncios] CAMPANHA - VENDAS ABERTA: Excluir (ALTA) — R$ 147,04 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+  - [Conjuntos de anuncios] CAMPANHA - RMKT INSTA: Excluir (ALTA) — R$ 47,60 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+  - [Anuncios] CAMPANHA - VENDA ABERTA: Pausar (MEDIA) — R$ 27,67 gastos sem nenhuma conversao ate agora.
+  - [Anuncios] CAMPANHA - AREA VIP: Pausar (MEDIA) — R$ 32,46 gastos sem nenhuma conversao ate agora.
+  - [Anuncios] CAMPANHA - VIDEO: Excluir (ALTA) — R$ 45,67 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+  - [Publicos] Segmentacao do conjunto 120249717856890660: Excluir (MEDIA) — R$ 147,04 gastos sem nenhuma conversao — considere excluir esse ativo do proximo ciclo de testes.
+  - [Publicos] Segmentacao do conjunto 120249718178670660: Excluir (MEDIA) — R$ 47,60 gastos sem nenhuma conversao — considere excluir esse ativo do proximo ciclo de testes.
+  - [Criativos] Anúncio de um post da Página 2026-07-10-64e4ee90cb3b057b95cc43251807cf5d: Excluir (MEDIA) — R$ 45,67 gastos sem nenhuma conversao — considere excluir esse ativo do proximo ciclo de testes.
+
+-------------------------
+O que observar (confianca baixa — acompanhar antes de agir com forca)
+-------------------------
+  Nada em zona de duvida no momento.
+
+-------------------------
+O que testar
+-------------------------
+  - [Publicos] Segmentacao do conjunto 120249728099580660: Criar variacao (ALTA) — Frequencia 3.47 ja no limite (3.0) — sinal de saturacao. Crie uma variacao antes que o desempenho caia.
+  - [Criativos] Juntou, Deu Nisso! 2026-07-10-d8ba6014f15eaf589543316b5bed7db3: Criar variacao (ALTA) — Frequencia 3.14 ja no limite (3.0) — sinal de saturacao. Crie uma variacao antes que o desempenho caia.
+
+-------------------------
+O que verificar no rastreamento
+-------------------------
+  - Purchase: 0 conversoes de Purchase com R$ 208,48 investidos — ver 'Riscos identificados'. — normal neste modo (funil sem Purchase), mas confirme periodicamente no Gerenciador de Eventos se isso e esperado ou se ha um problema de configuracao no Pixel/pagina de confirmacao.
+
+-------------------------
+Ritmo de vendas (dados manuais — nao atribuidos a campanhas)
+-------------------------
+  Vendidos: 422 / Meta: 3500 / Faltam: 3078
+  Dias restantes: 35
+  Media diaria necessaria: 87.9
+  Vendas hoje: 0 — ABAIXO do ritmo necessario
+  Projecao ate o evento (se o ritmo de hoje se mantiver): 422 ingressos (NAO atinge a meta) — baseado em 1 dia, ruidoso; use como sinal rapido, nao previsao precisa.
+
+-------------------------
+Investimento x resultado geral (visao de conta — nao por campanha)
+-------------------------
+  Meta ainda nao atribuiu receita via Purchase no periodo — sem ROAS confiavel a partir da Meta.
+  Conferencia externa (dados manuais digitados em config_evento.json — NAO atribuidos a campanhas):
+    Investimento acumulado (manual): R$ 0,00
+    Faturamento acumulado (manual): R$ 21.100,00
+    ROI geral (manual): sem investimento informado.
+    Custo medio por venda (manual): sem dados suficientes.
+  Orcamento total planejado: R$ 31.000,00
+  Orcamento restante: R$ 31.000,00 (0.0% ja utilizado)

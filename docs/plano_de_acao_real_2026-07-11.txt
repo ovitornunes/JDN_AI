@@ -1,0 +1,195 @@
+===========================
+GESTOR IA - PLANO DE ACAO
+===========================
+
+Data: 2026-07-11
+
+Status Geral do Evento: Atencao
+
+Chance de bater a meta: dados insuficientes
+
+Ingressos vendidos: 0
+Meta: 3500
+Faltam: 3500
+
+Receita: R$ 0,00
+Investimento: R$ 208,48
+CPA Atual: -
+ROAS: -
+
+-------------------------
+
+PRIORIDADE 1: Riscos identificados
+
+Descricao: 2 risco(s) identificado(s) que merecem atencao.
+
+Impacto esperado: Agir sobre esses riscos agora evita perdas maiores (orcamento desperdicado, meta nao atingida, oportunidade de lote perdida).
+
+Urgencia: Imediata (hoje)
+
+Responsavel: Gestor de trafego + plataforma de ticketing
+
+Confianca: MEDIA
+
+-------------------------
+
+PRIORIDADE 2: Orcamento diario
+
+Descricao: Nenhuma campanha foi classificada como vencedora ou perdedora — provavelmente porque kpis_alvo (cpa_maximo_aceitavel/roas_minimo_aceitavel) nao esta configurado em config_evento.json.
+
+Impacto esperado: Sem essa configuracao, qualquer valor especifico recomendado seria um chute.
+
+Urgencia: Esta semana
+
+Responsavel: Gestor de trafego
+
+Confianca: MEDIA
+
+-------------------------
+
+PRIORIDADE 3: Criativos para substituir
+
+Descricao: 1 criativo(s) com fadiga de audiencia e 5 com desempenho fraco identificados.
+
+Impacto esperado: Renovar criativos cansados tende a recuperar CTR e reduzir CPA.
+
+Urgencia: Esta semana
+
+Responsavel: Time de criacao
+
+Confianca: MEDIA
+
+-------------------------
+
+PRIORIDADE 4: Atingimento da meta
+
+Descricao: Nao e possivel prever ainda: faltam vendas importadas e/ou meta_ingressos/data_limite_meta em config_evento.json.
+
+Impacto esperado: Sem isso, o sistema nao consegue projetar o atingimento da meta.
+
+Urgencia: Esta semana
+
+Responsavel: Gestor de trafego
+
+Confianca: BAIXA
+
+-------------------------
+
+PRIORIDADE 5: Campanhas para aumentar orcamento
+
+Descricao: Nenhuma campanha esta classificada como vencedora no periodo analisado.
+
+Impacto esperado: Aumentar orcamento sem uma vencedora clara tende a desperdicar verba.
+
+Urgencia: Quando possivel
+
+Responsavel: Gestor de trafego
+
+Confianca: MEDIA
+
+-------------------------
+
+Vereditos por entidade (Head de Growth)
+
+Campanhas: 2 Continuar, 2 Excluir
+Conjuntos de anuncios: 2 Continuar, 2 Excluir
+Anuncios: 15 Continuar, 2 Pausar, 1 Excluir
+Publicos: 1 Continuar, 2 Excluir, 1 Criar variacao
+Criativos: 16 Continuar, 1 Excluir, 1 Criar variacao
+
+Requerem acao (motivo completo — lista integral em 'python main.py diretor'):
+  - [Campanhas] CAMPANHA - VENDAS ABERTA — PIXEL: Excluir — R$ 147,04 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+  - [Campanhas] CAMPANHA - RMKT INSTA — PIXEL: Excluir — R$ 47,60 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+  - [Conjuntos de anuncios] CAMPANHA - VENDAS ABERTA: Excluir — R$ 147,04 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+  - [Conjuntos de anuncios] CAMPANHA - RMKT INSTA: Excluir — R$ 47,60 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+  - [Anuncios] CAMPANHA - VIDEO: Excluir — R$ 45,67 gastos sem nenhuma conversao — muito acima do razoavel para continuar dando chance.
+  - [Anuncios] CAMPANHA - VENDA ABERTA: Pausar — R$ 27,67 gastos sem nenhuma conversao ate agora.
+  - [Anuncios] CAMPANHA - AREA VIP: Pausar — R$ 32,46 gastos sem nenhuma conversao ate agora.
+  - [Publicos] Segmentacao do conjunto 120249728099580660: Criar variacao — Frequencia 3.47 ja no limite (3.0) — sinal de saturacao. Crie uma variacao antes que o desempenho caia.
+  - [Publicos] Segmentacao do conjunto 120249717856890660: Excluir — R$ 147,04 gastos sem nenhuma conversao — considere excluir esse ativo do proximo ciclo de testes.
+  - [Publicos] Segmentacao do conjunto 120249718178670660: Excluir — R$ 47,60 gastos sem nenhuma conversao — considere excluir esse ativo do proximo ciclo de testes.
+  - [Criativos] Juntou, Deu Nisso! 2026-07-10-d8ba6014f15eaf589543316b5bed7db3: Criar variacao — Frequencia 3.14 ja no limite (3.0) — sinal de saturacao. Crie uma variacao antes que o desempenho caia.
+  - [Criativos] Anúncio de um post da Página 2026-07-10-64e4ee90cb3b057b95cc43251807cf5d: Excluir — R$ 45,67 gastos sem nenhuma conversao — considere excluir esse ativo do proximo ciclo de testes.
+
+-------------------------
+
+Campanhas que devem:
+
+⬆ Aumentar orcamento
+  Nenhuma no momento.
+
+⬇ Diminuir orcamento
+  Nenhuma no momento.
+
+❌ Desligar
+  Nenhuma no momento.
+
+🆕 Criar
+  Nenhuma no momento.
+
+-------------------------
+
+Criativos
+
+Melhores:
+  - Anúncio de um post da Página 2026-07-10-bbe848e1f94d6b357bb9a756c37eff9d
+  - Anúncio de um post da Página 2026-07-10-1f8326b3cdfcb30d0f73e0ffe271fea8
+  - Anúncio de um post da Página 2026-07-10-64e4ee90cb3b057b95cc43251807cf5d
+  - Juntou, Deu Nisso! 2026-07-10-fdb77b6ba1d2e01d700175196df9367f
+  - Anúncio de um post da Página 2026-07-10-47b81e7ea7ba25cb120546c522cbfb91
+
+Piores:
+  - Anúncio de um post da Página 2026-07-09-97ff563a52f793e3c8663fa5c6960a38
+  - Anúncio de um post da Página 2026-07-09-8a7a9c977ca32f826574c701def4fcfb
+  - Anúncio de um post da Página 2026-07-09-4c87d88bb73e6a9a12ebb9499c91c69d
+  - Anúncio de um post da Página 2026-07-09-8504ee9cbc10326103b4060578661123
+  - Anúncio de um post da Página 2026-07-10-47b81e7ea7ba25cb120546c522cbfb91
+
+Saturados:
+  - Juntou, Deu Nisso! 2026-07-10-d8ba6014f15eaf589543316b5bed7db3
+
+Criar novos:
+  - Produza 3 novo(s) criativo(s) para substituir saturados/fracos.
+
+-------------------------
+
+Publicos
+
+Escalar:
+  Nenhuma no momento.
+
+Testar:
+  - 'CAMPANHA - RMKT LISTA' tem o melhor CTR, mas nenhuma conversao comprovada ainda — teste variacoes com cautela, nao escale ainda.
+
+Excluir:
+  - CAMPANHA - VENDAS ABERTA (gasto R$ 147,04, 0 conversoes)
+  - CAMPANHA - RMKT INSTA (gasto R$ 47,60, 0 conversoes)
+
+Sobreposicao (verificacao aproximada — use o Gerenciador de Anuncios para o oficial):
+  Nenhuma sobreposicao aparente detectada.
+
+-------------------------
+
+Alertas
+
+Pixel: OK — disparo recente.
+Purchase: 0 conversoes de Purchase com R$ 208,48 investidos — ver 'Riscos identificados'.
+Frequencia: 1 campanha(s) acima de 3.0 de frequencia.
+CPM alto: 1 campanha(s) com CPM 50%+ acima da media da conta (R$ 12,37).
+CPA alto: cpa_maximo_aceitavel nao configurado em config_evento.json.
+CTR baixo: 1 campanha(s) com CTR abaixo de 1.0% (limiar padrao 1.0% — configure ctr_minimo_aceitavel para um valor especifico).
+
+-------------------------
+
+Previsao
+
+Hoje: 0
+7 dias: -
+15 dias: -
+Data do evento: -
+
+-------------------------
+
+Resumo Executivo
+
+[ALTA] Riscos identificados: Confirme no Events Manager da Meta se o evento Purchase esta sendo recebido; confirme com a plataforma de ticketing se o pixel dispara na pagina de confirmacao de pagamento.
